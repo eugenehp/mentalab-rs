@@ -1,6 +1,6 @@
 [package]
 name          = "mentalab"
-version       = "0.0.1"
+version       = "0.0.2"
 edition       = "2021"
 rust-version  = "1.94"
 description   = "Rust driver for Mentalab Explore and Explore+ over Bluetooth Classic, and Explore Pro over Bluetooth LE and USB with recording, BIN conversion and LSL (ported from explorepy 4.6)"
